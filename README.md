@@ -6,11 +6,7 @@
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+Cybersecurity;Web+Application+Security+%7C+API+Security;Learning+%7C+Testing+%7C+Securing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Exploring+the+World+of+Cybersecurity;Web+Application+Security+%7C+API+Security;Learning+%7C+Testing+%7C+Securing)" alt="Typing SVG" />
 
-\<p>
-&#x20; \<a href="[https://github.com/maha27798](https://github.com/maha27798)">\<img src="[https://img.shields.io/badge/GitHub-maha27798-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-maha27798-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/maha-fatima-cyberdesign/](https://www.linkedin.com/in/maha-fatima-cyberdesign/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
-&#x20; \<a href="mailto\:mahafatima027\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
-\</p>
+\<p> \<a href="[https://github.com/maha27798](https://github.com/maha27798)">\<img src="[https://img.shields.io/badge/GitHub-maha27798-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-maha27798-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />\</a> \<a href="[https://www.linkedin.com/in/maha-fatima-cyberdesign/](https://www.linkedin.com/in/maha-fatima-cyberdesign/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a> \<a href="mailto\:mahafatima027\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a> \</p>
 
 📍 Sargodha, Pakistan
 
@@ -49,11 +45,21 @@ I believe in learning by doing — building practical projects, solving security
 
 **Programming & Development**
 
-\<p> \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" /> \</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
+\</p>
 
 **Additional Skills**
 
-\<p> \<img src="[https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=flat-square\&logo=figma\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=flat-square\&logo=canva\&logoColor=white)" /> \</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=flat-square\&logo=figma\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=flat-square\&logo=canva\&logoColor=white)" />
+\</p>
 
 ---
 
@@ -65,7 +71,7 @@ I believe in learning by doing — building practical projects, solving security
 
 Research-based documentation of real-world vulnerabilities, CVEs, security incidents, technical analysis, potential impact, detection, and remediation.
 
-[\<b>Explore Repository →\</b>](https://github.com/maha27798/Cybersecurity-Case-Studies)
+[Explore Repository →](https://github.com/maha27798/Cybersecurity-Case-Studies)
 
 ### 02 | 🛡️ Secure Signup/Login API
 
@@ -73,7 +79,7 @@ Research-based documentation of real-world vulnerabilities, CVEs, security incid
 
 A practical authentication API demonstrating password hashing, JWT-based authentication, protected routes, input validation, security headers, and security testing.
 
-[\<b>Explore Repository →\</b>](https://github.com/maha27798/secure-api)
+[Explore Repository →](https://github.com/maha27798/secure-api)
 
 ### 03 | 📋 Professional Pentest Report Generator
 
@@ -81,7 +87,7 @@ A practical authentication API demonstrating password hashing, JWT-based authent
 
 A Python-based penetration testing report generator featuring severity classification, CVSS scoring, executive summaries, risk matrices, and automated PDF reports.
 
-[\<b>Explore Repository →\</b>](https://github.com/maha27798/Professional-Pentest-Report-Generator)
+[Explore Repository →](https://github.com/maha27798/Professional-Pentest-Report-Generator)
 
 ### 04 | 🎯 OWASP Juice Shop Security Assessment
 
@@ -89,7 +95,7 @@ A Python-based penetration testing report generator featuring severity classific
 
 A practical security assessment project documenting manual and automated testing techniques against OWASP Juice Shop.
 
-[\<b>Explore Repository →\</b>](https://github.com/maha27798/OWASP-Juice-Shop-Security-Report)
+[Explore Repository →](https://github.com/maha27798/OWASP-Juice-Shop-Security-Report)
 
 ### 05 | 🐍 Python TCP Port Scanner
 
@@ -97,7 +103,7 @@ A practical security assessment project documenting manual and automated testing
 
 An educational TCP port scanner built to explore network scanning, port discovery, and basic reconnaissance in authorized environments.
 
-[\<b>Explore Repository →\</b>](https://github.com/maha27798/Syntecxhub_Project_PortScanner)
+[Explore Repository →](https://github.com/maha27798/Syntecxhub_Project_PortScanner)
 
 ### 06 | 🎄 Advent of Cyber 2026
 
@@ -105,7 +111,7 @@ An educational TCP port scanner built to explore network scanning, port discover
 
 Documenting practical lab methodologies, Linux commands, security concepts, and technical learning from Advent of Cyber 2026.
 
-[\<b>Explore Repository →\</b>](https://github.com/maha27798/Advent-of-Cyber-2026-Writeups)
+[Explore Repository →](https://github.com/maha27798/Advent-of-Cyber-2026-Writeups)
 
 ---
 
@@ -139,13 +145,11 @@ Documenting practical lab methodologies, Linux commands, security concepts, and 
 
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/maha-fatima-cyberdesign/](https://www.linkedin.com/in/maha-fatima-cyberdesign/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Maha_Fatima-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Maha_Fatima-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<a href="[https://www.linkedin.com/in/maha-fatima-cyberdesign/](https://www.linkedin.com/in/maha-fatima-cyberdesign/)">\<img src="[https://img.shields.io/badge/LinkedIn-Maha_Fatima-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Maha_Fatima-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
 
-\<a href="[https://www.behance.net/mahafatima8](https://www.behance.net/mahafatima8)"> \<img src="[https://img.shields.io/badge/Behance-Design_Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white](https://img.shields.io/badge/Behance-Design_Portfolio-1769FF?style=for-the-badge\&logo=behance\&logoColor=white)" /> \</a>
+\<a href="[https://www.behance.net/mahafatima8](https://www.behance.net/mahafatima8)">\<img src="[https://img.shields.io/badge/Behance-Design_Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white](https://img.shields.io/badge/Behance-Design_Portfolio-1769FF?style=for-the-badge\&logo=behance\&logoColor=white)" />\</a>
 
-\<a href="mailto\:mahafatima027\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-\</a>
+\<a href="mailto\:mahafatima027\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" />\</a>
 
 \</div>
 
