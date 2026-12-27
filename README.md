@@ -1,88 +1,84 @@
-# ⚡ MAHA FATIMA
+# MAHA FATIMA
 
-### `CYBERSECURITY ENTHUSIAST` | `JUNIOR PENETRATION TESTER`
+### Junior Penetration Tester | Web & AD Security | Python
 
-> Curious about vulnerabilities. Passionate about security. Always learning by doing.
+**Exploring vulnerabilities. Understanding attack paths. Strengthening security.**
 
-🔗 [LinkedIn](https://www.linkedin.com/in/maha-fatima-cyberdesign/) · [GitHub](https://github.com/maha27798) · [Behance](https://www.behance.net/mahafatima8)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/maha-fatima-cyberdesign/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme)](https://profile.hackthebox.com/profile/01a1fc48-13da-73ec-b190-c91f1248e86b)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/maha27798)
 
 ---
 
-## 🖥️ 01 — THE PERSON BEHIND THE TERMINAL
+## `01 // ABOUT ME`
 
-I'm a Software Engineering graduate building my journey in **Cybersecurity**, with a particular interest in Web Application and API Security.
+I'm a Software Engineering graduate pursuing a career in **Cybersecurity and Penetration Testing**.
 
-I enjoy exploring how applications work, identifying security weaknesses, understanding attack techniques, and learning how to defend systems against them.
+My interests lie in discovering security weaknesses, understanding how vulnerabilities affect applications and systems, and learning practical techniques to assess and improve security.
 
-My approach is simple: **Learn the concept → Practice in a lab → Document the findings → Improve.**
+I focus on hands-on practice rather than just theory, documenting my learning through security labs, projects, and technical writeups.
 
-## 🎯 02 — MY AREAS OF INTEREST
-
-| DOMAIN | FOCUS |
-|:--|:--|
-| 🌐 Web Security | OWASP Top 10, SQL Injection, XSS |
-| 🔌 API Security | Authentication, Authorization, Security Headers |
-| 🛰️ Network Security | Reconnaissance, Nmap, Enumeration |
-| 🐧 Linux | Kali Linux, Command Line |
-| 🐍 Security Automation | Python, Security Scripts |
-
-## 🛠️ 03 — TOOLS IN MY WORKFLOW
-
-**Security & Testing**
-
-`Kali Linux` `Burp Suite` `Nmap` `OWASP`
-
-**Programming & Development**
-
-`Python` `SQL` `JavaScript` `Git` `GitHub`
-
-**Learning Platforms**
-
-`TryHackMe` `Hands-on Labs` `VirtualBox`
-
-## 🚀 04 — SELECTED PROJECTS
-
-### 🔐 Advent of Cyber 2026 — Writeups
-Practical cybersecurity learning through TryHackMe challenges, technical walkthroughs, methodologies, and key concepts.
-
-[Explore Repository →](https://github.com/maha27798/Advent-of-Cyber-2026-Writeups)
-
-### 🛡️ Secure API
-A practical project exploring secure API development, authentication, and application security controls.
-
-[Explore Repository →](https://github.com/maha27798/secure-api)
-
-### 🧪 Cybersecurity Internship Tasks
-Hands-on security exercises and technical documentation from my cybersecurity internship.
-
-[Explore Repository →](https://github.com/maha27798/week-4-cyber-task)
-
-## 💼 05 — PROFESSIONAL EXPERIENCE
-
-**Cybersecurity Virtual Intern | DevelopersHub**
-
-`NOVEMBER 2025 — DECEMBER 2025` · Remote
-
-Worked on practical cybersecurity tasks involving:
-
-- API security and authentication concepts.
-- CORS configuration and rate limiting.
-- Content Security Policy (CSP) and HSTS.
-- Fail2Ban and OSSEC.
-- Python-based security exercises.
-
-## 📚 06 — LEARNING NEVER STOPS
-
-Currently developing my practical knowledge in:
-
+**My primary areas of interest:**
 - Web Application Penetration Testing
 - API Security Assessment
-- Authentication & Access Control
-- SQL Injection & Cross-Site Scripting
+- Active Directory Security
+- Vulnerability Assessment
 - Network Reconnaissance
-- Python for Security Automation
+- Security Automation with Python
 
-**Learning milestones**
+## `02 // TECHNICAL TOOLKIT`
+
+| Category | Technologies & Tools |
+|---|---|
+| Operating Systems | Kali Linux, Linux |
+| Security Testing | Burp Suite, Nmap, OWASP Top 10 |
+| Networking | TCP/IP, DNS, HTTP/HTTPS |
+| Programming | Python, SQL |
+| Development | Git, GitHub |
+| Security Concepts | Authentication, Authorization, XSS, SQL Injection |
+
+## `03 // PROFESSIONAL EXPERIENCE`
+
+**Cybersecurity Virtual Intern — DevelopersHub**
+
+`NOV – DEC 2025` · Remote
+
+Practical security tasks involving:
+- API security and authentication
+- CORS and rate limiting
+- CSP and HSTS security headers
+- Fail2Ban and OSSEC
+- Python security exercises
+
+**Cyber Ambassador — Cyberster**
+
+`JUN – OCT 2026`
+
+**Cyber Ambassador — Pakistan Cybersecurity Alliance**
+
+Contributing to cybersecurity awareness and community engagement.
+
+## `04 // SECURITY PROJECTS & RESEARCH`
+
+**Advent of Cyber 2026 — TryHackMe**
+
+Hands-on learning documentation covering security concepts, lab methodologies, Linux, web security, OSINT, SQL injection, race conditions, and more.
+
+[View Writeups](https://github.com/maha27798/Advent-of-Cyber-2026-Writeups)
+
+**Secure API**
+
+Practical work exploring API authentication and security controls.
+
+[View Repository](https://github.com/maha27798/secure-api)
+
+**Cybersecurity Internship Tasks**
+
+Documentation of practical cybersecurity exercises.
+
+[View Repository](https://github.com/maha27798/week-4-cyber-task)
+
+## `05 // CERTIFICATIONS & LEARNING`
 
 - TryHackMe — Pre Security
 - TryHackMe — Advent of Cyber 2025
@@ -90,8 +86,20 @@ Currently developing my practical knowledge in:
 - Google Cybersecurity learning
 - Meta Cybersecurity learning
 - Macquarie — AI for Cyber Security
+- Vanderbilt — ChatGPT & Cybersecurity
 
-## 📊 07 — GITHUB ACTIVITY
+## `06 // CURRENT FOCUS`
+
+Currently strengthening my practical understanding of:
+
+- Web application vulnerability assessment
+- API authentication and authorization testing
+- Active Directory security fundamentals
+- SQL Injection and Cross-Site Scripting
+- Linux-based security workflows
+- Python for security automation
+
+## `07 // GITHUB ACTIVITY`
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maha27798&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -99,22 +107,12 @@ Currently developing my practical knowledge in:
 
 ---
 
-## 🤝 08 — LET'S CONNECT
+## `08 // CONNECT`
 
-Interested in cybersecurity opportunities, collaborative projects, and connecting with people passionate about application security.
+I'm interested in cybersecurity opportunities, penetration testing internships, technical collaboration, and connecting with security professionals.
 
-📩 **Email:** mahafatima027@gmail.com
+- **LinkedIn:** [Maha Fatima](https://www.linkedin.com/in/maha-fatima-cyberdesign/)
+- **GitHub:** [maha27798](https://github.com/maha27798)
+- **Email:** [mahafatima027@gmail.com](mailto:mahafatima027@gmail.com)
 
-💼 **LinkedIn:** [Let's connect](https://www.linkedin.com/in/maha-fatima-cyberdesign/)
-
-💻 **GitHub:** [Explore my work](https://github.com/maha27798)
-
----
-
-<div align="center">
-
-### `THINK • TEST • SECURE`
-
-*Every vulnerability is an opportunity to learn.*
-
-</div>
+**`THINK LIKE AN ATTACKER. UNDERSTAND THE RISK. BUILD MORE SECURE SYSTEMS.`**
