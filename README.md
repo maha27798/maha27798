@@ -1,85 +1,131 @@
-# Maha Fatima
+&#x20;\<div align="center">
 
-### Junior Penetration Tester | Web & API Security
+# 𓆩 MAHA FATIMA 𓆪
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Junior_Penetration_Tester-00D9FF?style=for-the-badge)
-![Web Security](https://img.shields.io/badge/Focus-Web%20%26%20API%20Security-1F6FEB?style=for-the-badge)
+### CYBERSECURITY ENTHUSIAST · JUNIOR PENETRATION TESTER
 
-[LinkedIn](https://www.linkedin.com/in/maha-fatima-cyberdesign/) • [GitHub](https://github.com/maha27798) • [Behance](https://www.behance.net/mahafatima8)
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Breaking+Things+to+Understand+Them.;Exploring+Web+%26+API+Security.;Learning+Offensive+Security.;Building+a+Career+in+Cybersecurity](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=18\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Breaking+Things+to+Understand+Them.;Exploring+Web+%26+API+Security.;Learning+Offensive+Security.;Building+a+Career+in+Cybersecurity)." />
+
+\<img src="[https://img.shields.io/badge/WEB_SECURITY-00D9FF?style=for-the-badge](https://img.shields.io/badge/WEB_SECURITY-00D9FF?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/API_SECURITY-1266A5?style=for-the-badge](https://img.shields.io/badge/API_SECURITY-1266A5?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/ETHICAL_HACKING-24292E?style=for-the-badge](https://img.shields.io/badge/ETHICAL_HACKING-24292E?style=for-the-badge)" />
+
+
+\
+
+
+\</div>
 
 ---
 
-## About Me
+## ⌁ WHO AM I?
 
-I'm a Software Engineering professional with a strong interest in cybersecurity, ethical hacking, and application security.
+Not just interested in how technology works — I'm interested in how it can fail, how vulnerabilities can be discovered, and how systems can be secured.
 
-My current learning and practical focus includes:
+I'm a Software Engineering graduate pursuing my path in **Cybersecurity and Application Security**.
+
+My focus is on understanding real-world attack surfaces, testing application security, and turning hands-on learning into practical skills.
+
+```text
+01 / Explore the attack surface
+02 / Identify potential weaknesses
+03 / Understand and validate vulnerabilities
+04 / Document findings
+05 / Think about remediation
+```
+
+## ⌁ MY CYBERSECURITY ARSENAL
+
+**OFFENSIVE SECURITY**
+
+
+
+\
+
+
+**DEVELOPMENT & AUTOMATION**
+
+
+
+\
+
+
+**ENVIRONMENT & WORKFLOW**
+
+
+\
+
+
+## ⌁ PROOF OF WORK
+
+I prefer practical exploration over simply collecting tutorials. Here's what I'm working on:
+
+| PROJECT                                                                            | FOCUS                                                         |
+| ---------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [Advent of Cyber 2026](https://github.com/maha27798/Advent-of-Cyber-2026-Writeups) | Hands-on labs, attack methodologies & technical documentation |
+| [Secure API](https://github.com/maha27798/secure-api)                              | API security & secure authentication                          |
+| [Cybersecurity Internship Tasks](https://github.com/maha27798/week-4-cyber-task)   | Practical security exercises                                  |
+
+## ⌁ EXPERIENCE
+
+**Cybersecurity Virtual Intern — DevelopersHub**
+
+`NOV 2025 — DEC 2025` · Remote
+
+Worked on practical security exercises involving:
+
+- API security and authentication concepts
+- CORS, rate limiting and security headers
+- CSP and HSTS configuration concepts
+- Fail2Ban and OSSEC
+- Python-based security tasks
+
+## ⌁ CURRENTLY EXPLORING
 
 - Web Application Penetration Testing
-- API Security Testing
-- OWASP Top 10
-- Linux and Network Security
-- Python for Security Automation
-- Secure Software Development
+- API Vulnerability Assessment
+- Authentication & Broken Access Control
+- SQL Injection & Cross-Site Scripting
+- Network Reconnaissance
+- Security Automation with Python
 
-I believe in learning by doing — practicing in labs, documenting findings, and continuously improving my technical skills.
+## ⌁ LEARNING NEVER STOPS
 
-## Technical Skills
+\<details>
+\<summary>\<b>Certifications & Learning Journey\</b>\</summary>
 
-**Cybersecurity & Security Testing**
+- TryHackMe — Pre Security
+- TryHackMe — Advent of Cyber 2025
+- Google Cybersecurity learning
+- ISC2 — Security Principles
+- Meta Cybersecurity learning
+- Macquarie — AI for Cyber Security
+- Vanderbilt — ChatGPT & Cybersecurity
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat)
-![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat&logo=owasp&logoColor=white)
+\</details>
 
-**Programming & Development**
+## ⌁ GITHUB COMMAND CENTER
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+\<div align="center">
 
-**Tools & Platforms**
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=maha27798&show_icons=true&theme=tokyonight&hide_border=true&title_color=00D9FF&icon_color=00D9FF](https://github-readme-stats.vercel.app/api?username=maha27798\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=00D9FF\&icon_color=00D9FF)" />
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=maha27798&layout=compact&theme=tokyonight&hide_border=true&title_color=00D9FF](https://github-readme-stats.vercel.app/api/top-langs/?username=maha27798\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=00D9FF)" />
 
-## Featured Projects
+\<img width="95%" src="[https://streak-stats.demolab.com?user=maha27798&theme=tokyonight&hide_border=true&ring=00D9FF&fire=00D9FF](https://streak-stats.demolab.com?user=maha27798\&theme=tokyonight\&hide_border=true\&ring=00D9FF\&fire=00D9FF)" />
 
-| Project | Description |
-|---|---|
-| [Advent of Cyber 2026 Writeups](https://github.com/maha27798/Advent-of-Cyber-2026-Writeups) | Practical cybersecurity lab notes and learning documentation. |
-| [Secure API](https://github.com/maha27798/secure-api) | Secure API development and authentication implementation. |
-| [Week 4 Cyber Task](https://github.com/maha27798/week-4-cyber-task) | Cybersecurity internship task documentation. |
-
-## Current Learning Journey
-
-- Practicing hands-on cybersecurity labs on TryHackMe.
-- Exploring web application vulnerabilities.
-- Learning API authentication and authorization security.
-- Improving penetration testing methodology.
-- Documenting practical projects and technical learnings.
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maha27798&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maha27798&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=maha27798&theme=tokyonight&hide_border=true)
-
-## Let's Connect
-
-I'm open to connecting with cybersecurity professionals, security researchers, and fellow learners.
-
-- **LinkedIn:** [Maha Fatima](https://www.linkedin.com/in/maha-fatima-cyberdesign/)
-- **GitHub:** [maha27798](https://github.com/maha27798)
-- **Behance:** [Portfolio](https://www.behance.net/mahafatima8)
-- **Email:** [mahafatima027@gmail.com](mailto:mahafatima027@gmail.com)
+\</div>
 
 ---
 
-*Learn. Practice. Secure.*
+\<div align="center">
+
+### CONNECT. COLLABORATE. SECURE.
+
+Open to cybersecurity opportunities, meaningful collaborations, and learning from the security community.
+
+
+
+**"Think like an attacker. Build like a defender."**
+
+\<img src="[https://komarev.com/ghpvc/?username=maha27798&label=PROFILE+VISITORS&color=00D9FF&style=flat-square](https://komarev.com/ghpvc/?username=maha27798\&label=PROFILE+VISITORS\&color=00D9FF\&style=flat-square)" />
+
+\</div>
