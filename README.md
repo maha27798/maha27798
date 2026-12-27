@@ -99,15 +99,10 @@ Currently strengthening my practical understanding of:
 - Linux-based security workflows
 - Python for security automation
 
-## `07 // GITHUB ACTIVITY`
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maha27798&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maha27798&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-## `08 // CONNECT`
+## `07 // CONNECT`
 
 I'm interested in cybersecurity opportunities, penetration testing internships, technical collaboration, and connecting with security professionals.
 
